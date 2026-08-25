@@ -19,14 +19,15 @@ I am an AI & Big Data student at Soonchunhyang University. I am interested in da
 
 ## Competition Experience
 
-The records below were rechecked through the signed-in DACON participant profile and the corresponding leaderboards on **2026-07-26**. Ongoing ranks are dated snapshots and may change.
+The five records below were rechecked against the official DACON leaderboards and advancement notice on **2026-08-25**. Public-stage and Final Private results are kept separate.
 
 | Competition | Status | Participation Type | Verified Result | Official Record |
 |---|---|---|---|---|
 | DACON ETRI Human Understanding Challenge | **Leaderboard Stage Completed** | **Individual** | Public: **1st / 0.50143** · Final Private: **118th / 0.59183** | [Schedule](https://www.dacon.io/competitions/official/236690/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard) |
 | 2026 Sungkyunkwan University Multimodal AI Bias Challenge | **Completed** | **Individual** | Public: **2nd · 1** · Final Private: **33rd / 263 · 0.85952** | [Schedule](https://www.dacon.io/competitions/official/236722/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236722/leaderboard) |
-| 2026 Samsung Collegiate Programming Challenge: AI Challenge | **Round 1 completed; advancement status not verified** | **Individual** | Public snapshot: **215th / 640 · 0.8686** | [Schedule](https://www.dacon.io/competitions/official/236730/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236730/leaderboard) |
-| 3rd Wind Power Generation Forecasting AI Competition - BARAM 2026 | **In Progress** | **Individual** | — | [Schedule](https://www.dacon.io/competitions/official/236727/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236727/leaderboard) |
+| 2026 Samsung Collegiate Programming Challenge: AI Challenge | **Round 1 completed; did not advance to Round 2** | **Individual** | Round 1 Public: **215th / 640 · 0.8686**. The hidden rank was not disclosed. | [Schedule](https://www.dacon.io/competitions/official/236730/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236730/leaderboard) · [Round 2 Notice](https://dacon.io/competitions/official/236730/talkboard/417055) |
+| 3rd Wind Power Generation Forecasting AI Competition - BARAM 2026 | **Completed** | **Individual** | Public: **76th · 0.65569** · Final Private: **43rd / 985 · 0.65307** | [Schedule](https://www.dacon.io/competitions/official/236727/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236727/leaderboard) |
+| 2025 Newspaper & Broadcasting Reader Data Analysis Idea Competition | **Completed** | **Individual** | Final: **13th / 46 · 1.7 points · 7 votes** | [Schedule](https://www.dacon.io/competitions/official/236606/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236606/leaderboard) |
 
 ### ETRI Key Learning
 

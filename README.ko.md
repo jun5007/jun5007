@@ -19,14 +19,15 @@
 
 ## 대회 경험
 
-아래 기록은 **2026-07-26**에 로그인된 DACON 참가 프로필과 각 리더보드에서 다시 확인했습니다. 진행 중인 순위는 해당 날짜의 스냅샷이며 변경될 수 있습니다.
+아래 5개 기록은 **2026-08-25**에 DACON 공식 리더보드와 진출 공지에서 다시 확인했습니다. Public 단계와 Final Private 결과는 구분해 표시합니다.
 
 | 대회 | 상태 | 참가 유형 | 확인된 결과 | 공식 기록 |
 |---|---|---|---|---|
 | DACON ETRI 휴먼이해 챌린지 | **리더보드 단계 종료** | **개인** | Public: **1위 / 0.50143** · Final Private: **118위 / 0.59183** | [일정](https://www.dacon.io/competitions/official/236690/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236690/leaderboard) |
 | 2026 성균관대학교 멀티모달 AI Bias 챌린지 | **종료** | **개인** | Public: **2위 · 1** · Final Private: **33위 / 263 · 0.85952** | [일정](https://www.dacon.io/competitions/official/236722/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236722/leaderboard) |
-| 2026 Samsung Collegiate Programming Challenge: AI 챌린지 | **1차 예선 종료, 진출 여부 미검증** | **개인** | Public 스냅샷: **215위 / 640 · 0.8686** | [일정](https://www.dacon.io/competitions/official/236730/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236730/leaderboard) |
-| 제3회 풍력발전량 예측 AI 경진대회 - BARAM 2026 | **진행 중** | **개인** | — | [일정](https://www.dacon.io/competitions/official/236727/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236727/leaderboard) |
+| 2026 Samsung Collegiate Programming Challenge: AI 챌린지 | **1차 종료, 2차 미진출** | **개인** | 1차 Public: **215위 / 640 · 0.8686**. Hidden 순위는 공개되지 않았습니다. | [일정](https://www.dacon.io/competitions/official/236730/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236730/leaderboard) · [2차 진출 공지](https://dacon.io/competitions/official/236730/talkboard/417055) |
+| 제3회 풍력발전량 예측 AI 경진대회 - BARAM 2026 | **종료** | **개인** | Public: **76위 · 0.65569** · Final Private: **43위 / 985 · 0.65307** | [일정](https://www.dacon.io/competitions/official/236727/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236727/leaderboard) |
+| 2025 신문과 방송 독자 데이터 분석 아이디어 경진대회 | **종료** | **개인** | 최종: **13위 / 46 · 1.7점 · 투표 7개** | [일정](https://www.dacon.io/competitions/official/236606/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236606/leaderboard) |
 
 ### ETRI에서 배운 점
 
