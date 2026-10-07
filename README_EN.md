@@ -1,0 +1,122 @@
+[한국어](./README.md) | English
+
+# Seokjun Lee
+
+## Profile
+
+**Department of AI & Big Data, Soonchunhyang University**
+
+I am building experience in structuring and solving problems with AI and data analysis while continuously strengthening the knowledge needed to do so.
+
+My project experience covers data collection and preprocessing, exploratory analysis, machine learning experiments, and result interpretation. Through these projects, I have learned to compare results, decide on improvement directions, and apply analysis methods suited to each problem.
+
+## Featured Projects
+
+### 1. Forecasting Monthly Industry Returns with Exchange-Rate Sensitivity and Synchronization
+
+**Spring 2025 | Four-person team project**
+
+A research project that used exchange-rate-sensitivity clusters and cross-industry synchronization signals to forecast next-month industry returns.
+
+**My role**
+
+- Consolidated stock-price data collected by each teammate with Minju Choo and prepared exchange-rate data collected by Chanki Hong for analysis.
+- Built the initial Walk-Forward Validation forecasting prototype that preserved temporal order, then co-implemented the final prediction component with synchronization information with Minsung Lee.
+- Wrote the code used to visualize the analysis results.
+- Drafted the presentation sections on topic selection, motivation, differentiation from prior work, and future improvements, and reviewed the final deck.
+- Minsung Lee wrote and presented the paper.
+
+**Technology**
+
+`Python` `Random Forest` `K-Means` `Walk-Forward Validation`
+
+**Outcome**
+
+- The course project received strong feedback and was developed into a conference paper following the professor's recommendation.
+- Participated as a co-author of a paper published in the KSCI Summer Conference 2025 proceedings.
+
+[Repository](https://github.com/jun5007/exchange-rate-synchronization) · [Paper on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
+
+### 2. DACON ETRI Human Understanding AI Competition
+
+**Spring 2026 | Individual participation**
+
+An individual competition project in which I developed predictive models with the official DACON dataset and iteratively refined the validation strategy and models based on submission results.
+
+**Approach and responsibilities**
+
+- Reviewed publicly shared approaches from previous award recipients and strong participants, other competition cases, and feedback from peers who also participated.
+- Used GPT to review ideas and experimental directions and Codex to assist code implementation.
+- Made the final decision on whether to adopt each idea and what to test next by comparing DACON evaluation results.
+- Explored and applied LightGBM-based experiments and ensembles to reduce reliance on a single public evaluation split.
+
+**Technology**
+
+`Python` `LightGBM` `Ensemble Learning` `GPT` `Codex`
+
+**Outcome and learning**
+
+- Recorded **1st / 0.50143** on the Public Leaderboard and **118th / 0.59183** on the Final Private Leaderboard.
+- I drafted a paper based on the competition results, but decided not to submit it after reviewing the Final Private Leaderboard result.
+- Learned that Public rank and generalization performance can diverge, reinforcing the importance of predefined local validation and final-model selection criteria.
+
+[Repository](https://github.com/jun5007/dacon-etri-human-understanding-2026) · [Official Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard)
+
+### 3. YouTube Topic Analysis of Samsung Electronics and SK Hynix
+
+**Fall 2026 | Individual course project**
+
+I collected and processed Korean YouTube comments related to Samsung Electronics and SK Hynix using the official YouTube Data API v3 and analyzed them with BERTopic. I compared topic shifts across four phases and manually reviewed topic labels proposed by an open-source LLM against keywords and representative documents.
+
+**My role**
+
+- Selected the topic and collected videos and comments through the YouTube Data API.
+- Preprocessed the comments, generated Sentence Transformer embeddings, and compared eight UMAP/HDBSCAN configurations for BERTopic analysis.
+- Manually reviewed LLM-assisted topic labels and visualized and interpreted company- and phase-level changes.
+
+**Technology**
+
+`Python` `YouTube Data API` `Sentence Transformers` `BERTopic` `UMAP` `HDBSCAN`
+
+**Outcome**
+
+- Analyzed 4,826 of 7,296 raw comments and identified 26 topics after comparing eight UMAP/HDBSCAN configurations.
+- Selected the final configuration by considering topic count, outlier ratio, and practical interpretability together.
+
+[Repository](https://github.com/jun5007/semiconductor-youtube-topic-analysis)
+
+## Research & Competition
+
+- [Forecasting Monthly Industry Returns Using Exchange-Rate Sensitivity-Based Clustering and a Synchronization Index](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990) — KSCI Summer Conference 2025, **Co-author**. Minsung Lee wrote and presented the paper.
+- DACON ETRI Human Understanding AI Competition — **Individual participation**, **1st** on the Public Leaderboard and **118th** on the Final Private Leaderboard.
+
+## Experience
+
+### GIGIL — Internship
+
+**June 25–July 17, 2026**
+
+- Planned an AI service proposal for a client at an advertising and marketing company.
+- Reviewed applicable AI/ML models, required data and potential uses, UI/UX direction, and the implementation technology stack.
+- Developed the findings into a proposal deck, incorporated manager feedback, and delivered the final presentation to company executives and team leads.
+
+Project details are not disclosed due to confidentiality obligations.
+
+## Skills
+
+| Skill | Applied experience |
+|---|---|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | Data preprocessing, analysis, and machine learning experiments |
+| ![SQL](https://img.shields.io/badge/SQL-336791?style=flat) | Basic querying with `SELECT`, `WHERE`, `GROUP BY`, and `JOIN` |
+| ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) | Organizing analysis and experiment workflows |
+| ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) | Developing and running Python projects |
+| ![Ensemble Learning](https://img.shields.io/badge/Ensemble_Learning-555555?style=flat) | Experiments that combine predictions from multiple models |
+
+## Relevant Coursework
+
+`Introduction to Data Science` `Data Mining` `Machine Learning` `Exploratory Data Analysis` `Unstructured Data Analysis` `Multivariate Analysis` `Applied Deep Learning` `Database` `Linux Systems and Applications` `Large Language Models` `Time Series Analysis` `Data Structures and Algorithms` `Open Source Software Applications`
+
+## Certifications & Assessments
+
+- **Google Analytics Certification (2026)** — Issued: June 12, 2026 · Expires: June 12, 2027
+- **TOPCIT** — 23rd: 200 · 24th: 190 · 25th: 308 · 26th scheduled for October 10, 2026

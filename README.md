@@ -1,67 +1,122 @@
-**English** | [한국어](./README.ko.md)
+한국어 | [English](./README_EN.md)
 
-# Seokjun Lee
+# 이석준 | Seokjun Lee
 
-## About Me
+## Profile
 
-I am an AI & Big Data student at Soonchunhyang University. I am interested in data analysis, machine learning, and data preprocessing, with a particular focus on financial and time-series data.
+**순천향대학교 AI빅데이터학과**
 
-**Interests:** Data Analysis · Machine Learning · Time Series Analysis · Financial Data Analysis · Data Preprocessing · Reproducible Research
+AI와 데이터 분석을 활용해 문제를 구조화하고 해결하는 경험을 쌓으며, 필요한 지식을 꾸준히 공부하고 있습니다.
+
+데이터 수집·전처리부터 분석, 머신러닝 모델링, 결과 해석까지 프로젝트 전 과정을 경험했습니다. 프로젝트에서는 결과를 비교하고 개선 방향을 스스로 판단하며, 문제에 적합한 분석 방법을 찾아 적용하는 경험을 쌓고 있습니다.
 
 ## Featured Projects
 
-| Project | Problem | My Role / Project Type | Status / Result | Repository |
-|---|---|---|---|---|
-| Generative AI Package Dependency Analysis | Identify central packages, dependency communities, and structurally similar alternatives | Team Project | A `PORTFOLIO_REFACTORED_VERSION` results-analysis Notebook clean-runs against the six published CSV files; the original collection and cleaning pipeline remains non-public. | [Repository](https://github.com/jun5007/genai-package-dependency-network) · [Notebook](https://github.com/jun5007/genai-package-dependency-network/blob/main/notebooks/01_public_results_analysis.ipynb) |
-| Exchange-Rate and Industry Return Walk-Forward Analysis | Examine exchange-rate sensitivity, synchronization features, and next-month industry returns | Collected and preprocessed assigned stock data in a shared format; co-developed Walk-Forward Validation with Minsung Lee. **Co-author; manuscript written by Minsung Lee.** | A partial R implementation is public; the source data are unavailable, so performance revalidation is required. | [Repository](https://github.com/jun5007/exchange-rate-synchronization) |
-| News/Search Trends & Stock Market Response | Explore market-attention proxies and next-trading-day price and volume responses | Participated in the team collection of Naver search data and organization of BIGKinds news data; completed the final data consolidation and visualizations. | A sanitized `PORTFOLIO_REFACTORED_VERSION` Notebook is public; original and derived data remain excluded. Static validation passed, but a clean end-to-end run has not been verified, so historical results remain unverified. | [Repository](https://github.com/jun5007/issue-stock-eda) · [Notebook](https://github.com/jun5007/issue-stock-eda/blob/main/notebooks/01_team_integrated_analysis.ipynb) |
-| DACON ETRI Human Understanding Challenge | Evaluate a human-understanding AI competition submission | **Individual participant** | **Leaderboard Stage Completed.** Public Leaderboard: **1st / 0.50143** · Final Private Leaderboard: **118th / 0.59183**. The public modular pipeline is a `PORTFOLIO_REFACTORED_VERSION`. The `test684` chain is the verified Public-best candidate; the exact final submission selection between the remaining historical candidates has not been conclusively verified. | [Repository](https://github.com/jun5007/dacon-etri-human-understanding-2026) · [Schedule](https://www.dacon.io/competitions/official/236690/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard) |
+### 1. 환율 민감도 기반 클러스터링과 산업별 월간 수익률 예측
 
-## Competition Experience
+**2025년 1학기 | 4인 팀 프로젝트**
 
-The five records below were rechecked against the official DACON leaderboards and advancement notice on **2026-08-25**. Public-stage and Final Private results are kept separate.
+환율 민감도 기반 군집과 산업 간 동조 정보를 활용해 다음 달 산업별 수익률을 예측한 연구 프로젝트입니다.
 
-| Competition | Status | Participation Type | Verified Result | Official Record |
-|---|---|---|---|---|
-| DACON ETRI Human Understanding Challenge | **Leaderboard Stage Completed** | **Individual** | Public: **1st / 0.50143** · Final Private: **118th / 0.59183** | [Schedule](https://www.dacon.io/competitions/official/236690/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard) |
-| 2026 Sungkyunkwan University Multimodal AI Bias Challenge | **Completed** | **Individual** | Public: **2nd · 1** · Final Private: **33rd / 263 · 0.85952** | [Schedule](https://www.dacon.io/competitions/official/236722/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236722/leaderboard) |
-| 2026 Samsung Collegiate Programming Challenge: AI Challenge | **Round 1 completed; did not advance to Round 2** | **Individual** | Round 1 Public: **215th / 640 · 0.8686**. The hidden rank was not disclosed. | [Schedule](https://www.dacon.io/competitions/official/236730/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236730/leaderboard) · [Round 2 Notice](https://dacon.io/competitions/official/236730/talkboard/417055) |
-| 3rd Wind Power Generation Forecasting AI Competition - BARAM 2026 | **Completed** | **Individual** | Public: **76th · 0.65569** · Final Private: **43rd / 985 · 0.65307** | [Schedule](https://www.dacon.io/competitions/official/236727/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236727/leaderboard) |
-| 2025 Newspaper & Broadcasting Reader Data Analysis Idea Competition | **Completed** | **Individual** | Final: **13th / 46 · 1.7 points · 7 votes** | [Schedule](https://www.dacon.io/competitions/official/236606/overview/schedule) · [Leaderboard](https://www.dacon.io/competitions/official/236606/leaderboard) |
+**내 역할**
 
-### ETRI Key Learning
+- 각 팀원이 수집한 산업별 종목 주가 데이터를 추민주와 함께 통합하고, 홍찬기가 수집한 환율 데이터를 분석용으로 정리했습니다.
+- 시간 순서를 보존한 Walk-Forward Validation 초기 예측 프로토타입을 구현하고, 이후 이민성과 동조 정보를 포함한 최종 예측 파트를 공동 구현했습니다.
+- 분석 결과 시각화 코드를 작성했습니다.
+- 발표자료의 주제 선정, 선정 이유, 기존 프로젝트와의 차별점, 향후 개선 방향을 작성하고 최종 자료를 검토했습니다.
+- 논문 원고 작성과 발표는 이민성이 담당했습니다.
 
-Public leaderboard rank and real generalization performance can differ. I learned to define the validation strategy and final-submission criteria before model development, and I will use predetermined local validation rules and experiment records to select models in future competitions.
+**기술**
 
-## Publication
+`Python` `Random Forest` `K-Means` `Walk-Forward Validation`
 
-- 이민성, 홍찬기, 추민주, 이석준, 우지영, “환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측,” *한국컴퓨터정보학회 2025 하계학술대회 논문집*, 제33권 제2호, pp. 959–961, 2025.07.
-  - Role: **Co-author**
-  - Related Project: [exchange-rate-synchronization](https://github.com/jun5007/exchange-rate-synchronization)
-  - Official Paper: [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
+**성과**
 
-## Tech Stack
+- 수업 프로젝트에서 높은 평가를 받았고, 교수님의 논문화 권유를 받아 학술대회 논문으로 발전했습니다.
+- KSCI 2025 하계학술대회 논문 공동저자로 참여했습니다.
 
-| Area | Tools |
+[Repository](https://github.com/jun5007/exchange-rate-synchronization) · [DBpia 논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
+
+### 2. DACON ETRI 휴먼이해 인공지능 논문경진대회
+
+**2026년 1학기 | 개인 참가**
+
+DACON 공식 데이터를 활용해 예측 모델을 개발하고, 제출 결과를 바탕으로 검증 방법과 모델을 반복적으로 개선한 프로젝트입니다.
+
+**접근 및 내 역할**
+
+- 전년도 수상자와 우수 참가자의 공개 접근법, 다른 참가자 사례, 함께 참가한 지인의 의견을 검토했습니다.
+- GPT는 아이디어와 실험 방향을 검토하는 데, Codex는 코드 구현을 보조하는 데 활용했습니다.
+- 각 아이디어의 적용 여부와 다음 실험 방향은 DACON 평가 결과를 비교해 직접 결정했습니다.
+- Public 점수에 대한 의존을 줄이기 위해 LightGBM 기반 실험과 앙상블을 검토·적용했습니다.
+
+**기술**
+
+`Python` `LightGBM` `Ensemble Learning` `GPT` `Codex`
+
+**성과와 배운 점**
+
+- Public Leaderboard **1위 / 0.50143**, Final Private Leaderboard **118위 / 0.59183**를 기록했습니다.
+- 대회 결과를 바탕으로 논문 초안까지 작성했으나, Final Private 결과를 확인한 뒤 최종 제출하지 않았습니다.
+- Public 순위와 실제 일반화 성능이 다를 수 있음을 경험하며, 사전에 정한 로컬 검증과 제출 모델 선택 기준의 중요성을 배웠습니다.
+
+[Repository](https://github.com/jun5007/dacon-etri-human-understanding-2026) · [Official Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard)
+
+### 3. 삼성전자·SK하이닉스 YouTube 담론 토픽 분석
+
+**2026년 2학기 | 개인 수업 프로젝트**
+
+공식 YouTube Data API v3로 수집한 삼성전자·SK하이닉스 관련 한국어 댓글을 전처리하고 BERTopic으로 분석했습니다. 회사와 주가 흐름에 따라 나눈 네 시기별 토픽 변화를 비교하고, 오픈소스 LLM이 제안한 레이블을 키워드와 대표 문서를 바탕으로 직접 검토했습니다.
+
+**내 역할**
+
+- 주제를 선정하고 YouTube Data API로 분석 대상 영상과 댓글을 수집했습니다.
+- 댓글 전처리와 Sentence Transformer 임베딩을 수행하고, UMAP/HDBSCAN 8개 설정을 비교해 BERTopic 분석을 진행했습니다.
+- LLM이 제안한 토픽 레이블을 직접 검토하고, 결과를 시각화해 회사·시기별 변화를 해석했습니다.
+
+**기술**
+
+`Python` `YouTube Data API` `Sentence Transformers` `BERTopic` `UMAP` `HDBSCAN`
+
+**성과**
+
+- Raw 댓글 7,296개 중 4,826개를 최종 분석하고, UMAP/HDBSCAN 8개 설정을 비교해 BERTopic 26개 토픽을 도출했습니다.
+- 토픽 수, outlier 비율, 실제 해석 가능성을 함께 비교해 최종 설정을 선택했습니다.
+
+[Repository](https://github.com/jun5007/semiconductor-youtube-topic-analysis)
+
+## Research & Competition
+
+- [환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990) — KSCI 2025 하계학술대회, **Co-author**. 논문 원고 작성과 발표는 이민성이 담당했습니다.
+- DACON ETRI 휴먼이해 인공지능 논문경진대회 — **개인 참가**, Public Leaderboard **1위**, Final Private Leaderboard **118위**.
+
+## Experience
+
+### GIGIL — 필리핀 인턴십
+
+**2026.06.25–2026.07.17**
+
+- 광고·마케팅 회사에서 고객사 제안용 AI 서비스 프로젝트를 기획했습니다.
+- 적용 가능한 AI/ML 모델, 필요한 데이터와 활용 방향, UI/UX 방향, 구현 기술 스택을 검토했습니다.
+- 검토 내용을 PPT 제안서로 정리하고 팀장 피드백을 반영했으며, 회사 경영진과 팀장진 앞에서 최종 발표했습니다.
+
+프로젝트 세부 내용은 비밀유지 의무로 인해 공개하지 않습니다.
+
+## Skills
+
+| Skill | 활용 경험 |
 |---|---|
-| Programming & Querying | Python, R, SQL |
-| Data Processing | pandas, NumPy, tidyverse |
-| Machine Learning | scikit-learn, randomForest |
-| Visualization | Matplotlib, Seaborn |
-| Analytics Platforms | Google Analytics |
-| Analysis Workflow | Jupyter Notebook, Excel |
-| Version Control | Git, GitHub |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | 데이터 전처리, 분석, 머신러닝 실험 |
+| ![SQL](https://img.shields.io/badge/SQL-336791?style=flat) | 기본 데이터 조회와 `SELECT`, `WHERE`, `GROUP BY`, `JOIN` |
+| ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) | 분석 및 실험 과정 정리 |
+| ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) | Python 프로젝트 개발 및 실행 |
+| ![Ensemble Learning](https://img.shields.io/badge/Ensemble_Learning-555555?style=flat) | 여러 모델의 예측을 결합한 실험 |
 
-## Certification
+## Relevant Coursework
 
-- **Google Analytics Certification (2026)** — Google Skillshop
-  - Issued: **2026-06-12**
-  - Expires: **2027-06-12**
+`데이터과학입문` `데이터마이닝` `머신러닝` `탐색적데이터분석` `비정형데이터분석` `다변량분석` `딥러닝응용` `데이터베이스` `Linux시스템과응용` `LLM` `시계열분석` `자료구조 및 알고리즘` `오픈소스SW활용`
 
-## Portfolio Website
+## Certifications & Assessments
 
-- [jun5007.github.io](https://jun5007.github.io/)
-
-## Contact
-
-- [GitHub](https://github.com/jun5007)
+- **Google Analytics Certification (2026)** — 발급일: 2026.06.12 · 만료일: 2027.06.12
+- **TOPCIT** — 제23회 200점 · 제24회 190점 · 제25회 308점 · 제26회 2026.10.10 응시 예정
