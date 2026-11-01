@@ -89,6 +89,7 @@ I collected and processed Korean YouTube comments related to Samsung Electronics
 
 - [Forecasting Monthly Industry Returns Using Exchange-Rate Sensitivity-Based Clustering and a Synchronization Index](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990) — KSCI Summer Conference 2025, **Co-author**. Minsung Lee wrote and presented the paper.
 - DACON ETRI Human Understanding AI Competition — **Individual participation**, **1st** on the Public Leaderboard and **118th** on the Final Private Leaderboard.
+- [AI Technology Competition for Port Problem Solving](https://www.dacon.io/competitions/official/236771/overview/description) — **Individual participation** in a vessel entity-matching task.
 
 ## Experience
 

@@ -89,6 +89,7 @@ DACON 공식 데이터를 활용해 예측 모델을 개발하고, 제출 결과
 
 - [환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990) — KSCI 2025 하계학술대회, **Co-author**. 논문 원고 작성과 발표는 이민성이 담당했습니다.
 - DACON ETRI 휴먼이해 인공지능 논문경진대회 — **개인 참가**, Public Leaderboard **1위**, Final Private Leaderboard **118위**.
+- [항만 문제해결을 위한 AI 기술 공모전](https://www.dacon.io/competitions/official/236771/overview/description) — **개인 참가**. 선박 기록과 카탈로그를 연결하는 개체 매칭 과제를 수행했습니다.
 
 ## Experience
 
