@@ -70,7 +70,7 @@ An individual competition project in which I developed predictive models with th
 
 [Repository](https://github.com/jun5007/dacon-etri-human-understanding-2026) · [Official Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard)
 
-### 3. YouTube Topic Analysis of Samsung Electronics and SK Hynix
+### 4. YouTube Topic Analysis of Samsung Electronics and SK Hynix
 
 **Fall 2026 | Individual course project**
 
