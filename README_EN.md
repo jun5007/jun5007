@@ -8,19 +8,7 @@
 
 ## Featured Projects
 
-### 1. AI Music Scout
-
-**2026 | Individual project · public synthetic demo**
-
-A local music search and recommendation service that structures natural-language preferences with Qwen3, retrieves metadata candidates with multilingual-E5, validates song IDs and exclusions in Python, and serves a FastAPI UI.
-
-- **My work:** Recommendation checks for real IDs, exclusions, and tag evidence; search UI; public synthetic-data demo.
-- **Evidence:** A public demo smoke test and separate documentation for the original project's 161 tests.
-- **Limits:** The public demo uses 60 synthetic songs and fallback behavior. Human relevance evaluation and post-change GPU quality verification remain open.
-
-[Repository & run instructions](https://github.com/jun5007/ai-music-scout) · [Architecture](https://github.com/jun5007/ai-music-scout/blob/main/docs/ARCHITECTURE.md)
-
-### 2. Forecasting Monthly Industry Returns with Exchange-Rate Sensitivity and Synchronization
+### 1. Forecasting Monthly Industry Returns with Exchange-Rate Sensitivity and Synchronization
 
 **Spring 2025 | Four-person team project**
 
@@ -45,7 +33,7 @@ A research project that used exchange-rate-sensitivity clusters and cross-indust
 
 [Repository](https://github.com/jun5007/exchange-rate-synchronization) · [Paper on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 
-### 3. DACON ETRI Human Understanding AI Competition
+### 2. DACON ETRI Human Understanding AI Competition
 
 **Spring 2026 | Individual participation**
 
@@ -70,7 +58,7 @@ An individual competition project in which I developed predictive models with th
 
 [Repository](https://github.com/jun5007/dacon-etri-human-understanding-2026) · [Official Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard)
 
-### 4. YouTube Topic Analysis of Samsung Electronics and SK Hynix
+### 3. YouTube Topic Analysis of Samsung Electronics and SK Hynix
 
 **Fall 2026 | Individual course project**
 
@@ -92,6 +80,14 @@ I collected and processed Korean YouTube comments related to Samsung Electronics
 - Selected the final configuration by considering topic count, outlier ratio, and practical interpretability together.
 
 [Repository](https://github.com/jun5007/semiconductor-youtube-topic-analysis)
+
+## Unfinished Experiment & Retrospective
+
+### Evidence-Grounded Music Recommendation Prototype (AI Music Scout)
+
+An individual prototype connecting natural-language preferences, music metadata retrieval, Python validation rules, and a FastAPI UI. It reached a catalog-building pipeline, a 5,000-song semantic-search pilot, and a 60-song synthetic demo. **Human-rated recommendation quality and full-scale performance remain unverified**, so I do not present it as a finished service. The repository documents what worked, what stopped, and what I learned.
+
+[Experiment repository](https://github.com/jun5007/ai-music-scout) · [Project status](https://github.com/jun5007/ai-music-scout/blob/main/docs/PROJECT_STATUS.md) · [Retrospective](https://github.com/jun5007/ai-music-scout/blob/main/docs/PROJECT_RETROSPECTIVE.md)
 
 ## Research & Competition
 
