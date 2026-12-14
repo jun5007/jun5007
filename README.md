@@ -6,13 +6,23 @@
 
 **순천향대학교 AI빅데이터학과**
 
-AI와 데이터 분석을 활용해 문제를 구조화하고 해결하는 경험을 쌓으며, 필요한 지식을 꾸준히 공부하고 있습니다.
-
-데이터 수집·전처리부터 분석, 머신러닝 모델링, 결과 해석까지 프로젝트 전 과정을 경험했습니다. 프로젝트에서는 결과를 비교하고 개선 방향을 스스로 판단하며, 문제에 적합한 분석 방법을 찾아 적용하는 경험을 쌓고 있습니다.
+**지원 방향: 데이터 분석 및 응용 AI 개발 신입.** 데이터 수집·검증, 모델 실험, 결과 해석과 작은 실행 가능한 서비스까지 연결해 왔습니다. 공개 자료에는 재현 가능한 범위와 확인되지 않은 결과를 구분해 기록합니다.
 
 ## Featured Projects
 
-### 1. 환율 민감도 기반 클러스터링과 산업별 월간 수익률 예측
+### 1. AI Music Scout
+
+**2026년 | 개인 개발 · 공개 합성 데모**
+
+자연어 취향을 구조화하고 음악 메타데이터에서 후보를 찾는 로컬 검색·추천 서비스입니다. Qwen3, multilingual-E5, Python 검증 규칙과 FastAPI UI를 연결했습니다.
+
+- **내가 만든 것:** 실제 곡 ID·제외 조건·태그 근거를 검증하는 추천 흐름, 검색 UI, 공개 합성 데이터 데모.
+- **검증:** 공개 데모 smoke test가 있으며, 원본 프로젝트의 161개 테스트 결과와 공개 데모의 검증 범위를 분리해 설명합니다.
+- **한계:** 공개 데모는 합성 60곡과 fallback 중심입니다. 사람 관련도 평가와 실제 GPU 변경 후 품질 재검증은 아직 완료되지 않았습니다.
+
+[Repository & run instructions](https://github.com/jun5007/ai-music-scout) · [Architecture](https://github.com/jun5007/ai-music-scout/blob/main/docs/ARCHITECTURE.md)
+
+### 2. 환율 민감도 기반 클러스터링과 산업별 월간 수익률 예측
 
 **2025년 1학기 | 4인 팀 프로젝트**
 
@@ -28,7 +38,7 @@ AI와 데이터 분석을 활용해 문제를 구조화하고 해결하는 경�
 
 **기술**
 
-`Python` `Random Forest` `K-Means` `Walk-Forward Validation`
+`R` `Random Forest` `K-Means` `Walk-Forward Validation`
 
 **성과**
 
@@ -37,7 +47,7 @@ AI와 데이터 분석을 활용해 문제를 구조화하고 해결하는 경�
 
 [Repository](https://github.com/jun5007/exchange-rate-synchronization) · [DBpia 논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 
-### 2. DACON ETRI 휴먼이해 인공지능 논문경진대회
+### 3. DACON ETRI 휴먼이해 인공지능 논문경진대회
 
 **2026년 1학기 | 개인 참가**
 
@@ -62,7 +72,7 @@ DACON 공식 데이터를 활용해 예측 모델을 개발하고, 제출 결과
 
 [Repository](https://github.com/jun5007/dacon-etri-human-understanding-2026) · [Official Leaderboard](https://www.dacon.io/competitions/official/236690/leaderboard)
 
-### 3. 삼성전자·SK하이닉스 YouTube 담론 토픽 분석
+### 4. 삼성전자·SK하이닉스 YouTube 담론 토픽 분석
 
 **2026년 2학기 | 개인 수업 프로젝트**
 
@@ -120,4 +130,4 @@ DACON 공식 데이터를 활용해 예측 모델을 개발하고, 제출 결과
 ## Certifications & Assessments
 
 - **Google Analytics Certification (2026)** — 발급일: 2026.06.12 · 만료일: 2027.06.12
-- **TOPCIT** — 제23회 200점 · 제24회 190점 · 제25회 308점 · 제26회 2026.10.10 응시 예정
+- **TOPCIT** — 제23회 200점 · 제24회 190점 · 제25회 308점
