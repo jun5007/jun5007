@@ -81,6 +81,12 @@ I collected and processed Korean YouTube comments related to Samsung Electronics
 
 [Repository](https://github.com/jun5007/semiconductor-youtube-topic-analysis)
 
+## Other Public Work
+
+- **Generative AI Package Dependency Analysis** — A team study of 50 packages. Its [public results Notebook](https://github.com/jun5007/genai-package-dependency-network/blob/main/notebooks/01_public_results_analysis.ipynb) clean-runs on published outputs, but the original collection pipeline is not public. I collected data, proposed analysis approaches, integrated team code, and produced visualizations; Yonghyeon Eom presented the team work. [Repository](https://github.com/jun5007/genai-package-dependency-network)
+- **News/Search Trends & Stock-Market Response** — I contributed to collection and organization, then completed data consolidation and main visualizations. The [public Notebook](https://github.com/jun5007/issue-stock-eda) is conditionally reproducible without the original data.
+- **TOUCHLINE 26** — An interactive football decision tool that distinguishes official match facts from its own tactical-fit estimates. See the [repository](https://github.com/jun5007/touchline-26) for validation and deployment status.
+
 ## Unfinished Experiment & Retrospective
 
 ### Evidence-Grounded Music Recommendation Prototype (AI Music Scout)
