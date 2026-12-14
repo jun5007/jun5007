@@ -12,11 +12,18 @@
 
 | 프로젝트 | 문제 | 내 역할 / 프로젝트 유형 | 상태 / 결과 | 저장소 |
 |---|---|---|---|---|
-| [AI Music Scout](https://github.com/jun5007/ai-music-scout) | 자연어 취향을 실제 음악 메타데이터 검색·추천 조건으로 연결 | 개인 개발: ID·제외 조건·근거 검증, FastAPI UI | 합성 60곡 공개 데모와 smoke test. 사람 관련도 평가는 미완료 | [실행 방법](https://github.com/jun5007/ai-music-scout#공개-합성-demo-실행) · [구조](https://github.com/jun5007/ai-music-scout/blob/main/docs/ARCHITECTURE.md) |
 | 생성형 AI 패키지 의존성 분석 | 중심 패키지, 의존성 커뮤니티, 구조적으로 유사한 대체 후보 파악 | 팀 프로젝트 | `PORTFOLIO_REFACTORED_VERSION` 공개 결과 분석 Notebook은 공개 CSV 6개로 깨끗한 전체 실행을 완료했으며, 원본 수집·정제 파이프라인은 공개하지 않았습니다. | [한국어 문서](https://github.com/jun5007/genai-package-dependency-network/blob/main/README.ko.md) · [Notebook](https://github.com/jun5007/genai-package-dependency-network/blob/main/notebooks/01_public_results_analysis.ipynb) |
 | 환율 및 산업 수익률 Walk-Forward 분석 | 환율 민감도, 동조 피처, 다음 달 산업 수익률 분석 | 담당 종목 데이터를 공통 형식으로 수집·전처리했으며, Minsung Lee와 Walk-Forward Validation을 공동 개발했습니다. **Co-author이며, 논문 원고는 Minsung Lee가 작성했습니다.** | 일부 R 구현을 공개했으며, 원본 데이터가 없어 성능 재검증이 필요합니다. | [한국어 문서](https://github.com/jun5007/exchange-rate-synchronization/blob/main/README.ko.md) |
 | 뉴스·검색 트렌드와 주식시장 반응 | 시장 관심도 proxy와 다음 거래일 가격·거래량 반응 탐색 | 팀원들과 네이버 검색량 수집 및 BIGKinds 뉴스 정리에 참여했고, 최종 데이터 통합 정리와 시각화를 담당했습니다. | 정리된 `PORTFOLIO_REFACTORED_VERSION` Notebook을 공개했으며 원본·파생 데이터는 제외했습니다. 정적 검사는 통과했지만 깨끗한 전체 실행은 검증하지 못해 과거 결과는 미검증 상태입니다. | [한국어 문서](https://github.com/jun5007/issue-stock-eda/blob/main/README.ko.md) · [Notebook](https://github.com/jun5007/issue-stock-eda/blob/main/notebooks/01_team_integrated_analysis.ipynb) |
 | DACON ETRI 휴먼이해 챌린지 | 휴먼이해 AI 대회 제출 모델 평가 | **개인 참가** | **리더보드 단계 종료.** Public Leaderboard: **1위 / 0.50143** · Final Private Leaderboard: **118위 / 0.59183**. 공개 모듈형 파이프라인은 `PORTFOLIO_REFACTORED_VERSION`입니다. `test684` 계열은 확인된 Public 최고 후보이며, 남아 있는 과거 후보 중 실제 최종 제출 선택은 현재 기록만으로 확정되지 않았습니다. | [한국어 문서](https://github.com/jun5007/dacon-etri-human-understanding-2026/blob/main/README.ko.md) · [일정](https://www.dacon.io/competitions/official/236690/overview/schedule) · [리더보드](https://www.dacon.io/competitions/official/236690/leaderboard) |
+
+## 미완료 실험과 회고
+
+### 근거 검증형 음악 추천 실험 (AI Music Scout)
+
+자연어 취향, 음악 메타데이터 검색, Python 검증 규칙, FastAPI 화면을 연결한 개인 프로토타입입니다. 카탈로그 구축·5,000곡 의미 검색 파일럿·합성 60곡 데모까지 진행했지만 **사람이 평가한 추천 품질과 전체 규모 성능을 검증하지 못했습니다.** 구현 범위와 중단 지점, 배운 점을 기록한 실험입니다.
+
+[실험 저장소](https://github.com/jun5007/ai-music-scout) · [프로젝트 상태](https://github.com/jun5007/ai-music-scout/blob/main/docs/PROJECT_STATUS.md) · [회고](https://github.com/jun5007/ai-music-scout/blob/main/docs/PROJECT_RETROSPECTIVE.md)
 
 ## 대회 경험
 
