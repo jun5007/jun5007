@@ -4,15 +4,23 @@
 
 ## Profile
 
-**Department of AI & Big Data, Soonchunhyang University**
-
-I am building experience in structuring and solving problems with AI and data analysis while continuously strengthening the knowledge needed to do so.
-
-My project experience covers data collection and preprocessing, exploratory analysis, machine learning experiments, and result interpretation. Through these projects, I have learned to compare results, decide on improvement directions, and apply analysis methods suited to each problem.
+**Seeking entry-level roles in data analysis and applied AI development.** I work across data collection, validation, model experiments, interpretation, and small runnable services. My public projects distinguish reproducible evidence from results that still need verification.
 
 ## Featured Projects
 
-### 1. Forecasting Monthly Industry Returns with Exchange-Rate Sensitivity and Synchronization
+### 1. AI Music Scout
+
+**2026 | Individual project · public synthetic demo**
+
+A local music search and recommendation service that structures natural-language preferences with Qwen3, retrieves metadata candidates with multilingual-E5, validates song IDs and exclusions in Python, and serves a FastAPI UI.
+
+- **My work:** Recommendation checks for real IDs, exclusions, and tag evidence; search UI; public synthetic-data demo.
+- **Evidence:** A public demo smoke test and separate documentation for the original project's 161 tests.
+- **Limits:** The public demo uses 60 synthetic songs and fallback behavior. Human relevance evaluation and post-change GPU quality verification remain open.
+
+[Repository & run instructions](https://github.com/jun5007/ai-music-scout) · [Architecture](https://github.com/jun5007/ai-music-scout/blob/main/docs/ARCHITECTURE.md)
+
+### 2. Forecasting Monthly Industry Returns with Exchange-Rate Sensitivity and Synchronization
 
 **Spring 2025 | Four-person team project**
 
@@ -28,7 +36,7 @@ A research project that used exchange-rate-sensitivity clusters and cross-indust
 
 **Technology**
 
-`Python` `Random Forest` `K-Means` `Walk-Forward Validation`
+`R` `Random Forest` `K-Means` `Walk-Forward Validation`
 
 **Outcome**
 
@@ -37,7 +45,7 @@ A research project that used exchange-rate-sensitivity clusters and cross-indust
 
 [Repository](https://github.com/jun5007/exchange-rate-synchronization) · [Paper on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 
-### 2. DACON ETRI Human Understanding AI Competition
+### 3. DACON ETRI Human Understanding AI Competition
 
 **Spring 2026 | Individual participation**
 
@@ -120,4 +128,4 @@ Project details are not disclosed due to confidentiality obligations.
 ## Certifications & Assessments
 
 - **Google Analytics Certification (2026)** — Issued: June 12, 2026 · Expires: June 12, 2027
-- **TOPCIT** — 23rd: 200 · 24th: 190 · 25th: 308 · 26th scheduled for October 10, 2026
+- **TOPCIT** — 23rd: 200 · 24th: 190 · 25th: 308
