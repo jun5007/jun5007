@@ -97,15 +97,21 @@ An individual prototype connecting natural-language preferences, music metadata 
 
 ## Experience
 
-### GIGIL — Internship
+### GIGIL Metama — Internship in the Philippines
 
-**June 25–July 17, 2026**
+**June 25–July 17, 2026 | Collaborative project**
 
-- Planned an AI service proposal for a client at an advertising and marketing company.
-- Reviewed applicable AI/ML models, required data and potential uses, UI/UX direction, and the implementation technology stack.
-- Developed the findings into a proposal deck, incorporated manager feedback, and delivered the final presentation to company executives and team leads.
+| Area | Experience |
+|---|---|
+| Challenge | Turn a previously paused AI-service idea into a technically grounded proposal |
+| My contribution | Built a demonstration model and presentation prototype, incorporated my fellow intern's UI/UX feedback, and co-developed the proposal deck |
+| Feedback | Used the team lead's feedback to explore finer distinctions needed in a real use case |
+| Communication | Presented in English to company executives and team leads |
+| Validation boundary | Presentation prototype only; no claim of field accuracy, product launch, or business impact |
 
-Project details are not disclosed due to confidentiality obligations.
+**Reflection:** I learned that implementation is only part of communicating a technical proposal. I was nervous during the final presentation and prepared English subtitles without first checking the audience's language needs. In future presentations I will confirm the audience's language and background early and adapt both the explanation and subtitles.
+
+The client, project topic, internal data, code, documents, and result figures remain confidential. This is a personal account, not an official company publication.
 
 ## Skills
 
