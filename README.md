@@ -83,6 +83,12 @@ DACON 공식 데이터를 활용해 예측 모델을 개발하고, 제출 결과
 
 [Repository](https://github.com/jun5007/semiconductor-youtube-topic-analysis)
 
+## 다른 공개 작업
+
+- **생성형 AI 패키지 의존성 분석** — 50개 패키지의 공개 결과를 분석한 팀 프로젝트. [공개 결과 분석 Notebook](https://github.com/jun5007/genai-package-dependency-network/blob/main/notebooks/01_public_results_analysis.ipynb)은 재실행했지만 원본 수집·정제 파이프라인은 비공개입니다. 저는 데이터 수집, 분석 방법 제안, 코드 통합과 시각화를 맡았고 발표는 엄용현 팀원이 담당했습니다. [저장소](https://github.com/jun5007/genai-package-dependency-network)
+- **뉴스·검색량과 주식시장 반응** — 팀의 데이터 수집·정리에 참여하고 최종 통합·시각화를 담당했습니다. [공개 Notebook](https://github.com/jun5007/issue-stock-eda)은 원본 데이터 없이 조건부로만 재현 가능합니다.
+- **TOUCHLINE 26** — 공식 경기 사실과 프로젝트 자체 전술 적합도 추정을 구분한 인터랙티브 축구 의사결정 도구입니다. [저장소](https://github.com/jun5007/touchline-26)의 검증·배포 상태를 확인해 주세요.
+
 ## 미완료 실험과 회고
 
 ### 근거 검증형 음악 추천 실험 (AI Music Scout)
