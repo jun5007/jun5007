@@ -47,7 +47,13 @@ AI & Big Data undergraduate at Soonchunhyang University, interested in connectin
 
 - **KSCI Summer Conference 2025 — Co-author:** Forecasting Monthly Industry Returns Using Exchange-Rate Sensitivity-Based Clustering and a Synchronization Index. Minsung Lee wrote and presented the paper. [Publication record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 - **DACON ETRI Human Understanding AI Challenge:** Individual participation, Public 1st / Final Private 118th. Reflected on the gap in terms of validation and model selection.
-- **AI Technology Challenge for Port Problem Solving:** Individual participation; vessel-record and catalog entity matching.
+- **AI Technology Challenge for Port Problem Solving:** Individual participation record; vessel-matching code and execution results are not available in the public portfolio.
+- **Sungkyunkwan University Multimodal AI Bias Challenge:** Public 2nd (1), Final Private 33rd/263 (0.85952).
+- **Samsung Collegiate Programming Challenge: AI Challenge:** Round 1 Public 215th/640 (0.8686); did not advance to round 2. Hidden rank not public.
+- **BARAM 2026 Wind Power Forecasting:** Public 76th (0.65569), Final Private 43rd/985 (0.65307).
+- **Newspaper & Broadcasting Reader Data Analysis Idea Competition:** Final 13th/46 (1.7 points, seven votes).
+
+These scores are recorded in the [existing competition portfolio](https://jun5007.github.io/#competitions). Competition outcomes are distinct from code release and reproducibility status.
 
 ## Technical Experience
 
