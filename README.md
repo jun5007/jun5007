@@ -4,9 +4,11 @@
 
 **Applied AI · LLM/RAG · Machine Learning · Data Science**
 
-순천향대학교 AI빅데이터학과에서 데이터 분석과 응용 AI를 공부하고 있습니다. 데이터를 수집·분석하고, 모델을 실험·검증하며, 결과를 실제로 사용해 볼 수 있는 프로토타입으로 연결하는 데 관심이 있습니다.
+순천향대학교 AI빅데이터학과 재학생으로 2027학년도 4학년 진학 예정입니다. 데이터 분석과 응용 AI를 공부하고 있습니다. 데이터를 수집·분석하고, 모델을 실험·검증하며, 결과를 실제로 사용해 볼 수 있는 프로토타입으로 연결하는 데 관심이 있습니다.
 
 [**포트폴리오 웹사이트**](https://jun5007.github.io/ko/) · [English portfolio](https://jun5007.github.io/) · [DACON 공식 프로필](https://dacon.io/myprofile/538894/competition) · [학술논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
+
+**연구 관심 분야:** 머신러닝·딥러닝, LLM/RAG, 데이터 분석, 의료 AI, 시계열 예측 (탐색 중). 대학원·연구 인턴십과 AI 관련 실무를 함께 준비하고 있습니다.
 
 ## 대표 프로젝트
 
@@ -16,7 +18,7 @@
 | [산업별 월간 수익률 예측](https://github.com/jun5007/exchange-rate-synchronization) · 팀 | K-Means, Random Forest, Walk-Forward Validation | KSCI 2025 하계학술대회 논문 공동저자. 초기 시계열 예측 프로토타입 구현 및 최종 예측 파트 공동 구현. 공개 R 코드는 원 연구 전체를 재현하지 않음. |
 | [DACON ETRI 휴먼이해 AI](https://github.com/jun5007/dacon-etri-human-understanding-2026) · 개인 | LightGBM, 검증, 앙상블 | Public 1위 (0.50143), Final Private 118위 (0.59183). 공개 코드는 포트폴리오 재구성본이며 점수 재현은 미검증. |
 | [반도체 YouTube 담론 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis) · 개인 | BERTopic, UMAP, HDBSCAN, 한국어 NLP | 최종 댓글 4,826개, 8개 설정 비교, 26개 토픽. 원문 데이터 미공개로 완전 재현은 제한적. |
-| [생성형 AI 패키지 의존성 분석](https://github.com/jun5007/genai-package-dependency-network) · 팀 | PyPI, 네트워크 분석, 데이터 시각화 | 패키지 50개, 버전 스냅샷 250행, 의존성 관계 4,509건. 공개 CSV 기반 결과 분석 Notebook 재실행 기록. 내 역할: 수집, 분석 설계 제안, 코드 통합·시각화. |
+| [DACON BARAM 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · 개인 | LightGBM, 시계열 검증, 물리 기반 피처 | Final Private 43위/985(상위 4.4%), Public 76위(0.65569). 재구성 Notebook 공개; 대회 점수 재현 미검증. |
 
 ### 코드·실험·결과 바로 보기
 
@@ -30,6 +32,7 @@
 
 | 프로젝트 | 내용 |
 |---|---|
+| [생성형 AI 패키지 의존성 분석](https://github.com/jun5007/genai-package-dependency-network) · 팀 | 50개 패키지, 250개 버전 스냅샷, 4,509개 관계. 공개 CSV 기반 결과 Notebook 재실행 기록; 수집·분석 설계·코드 통합·시각화 담당. |
 | [AI Music Scout](https://github.com/jun5007/ai-music-scout) · 개인 | 자연어 취향 기반 음악 메타데이터 검색. 5,000곡 의미 검색 파일럿, 60곡 합성 데모. 사람 대상 추천 품질과 전체 규모 성능은 미검증. |
 | [뉴스·검색량과 주식시장 반응 분석](https://github.com/jun5007/issue-stock-eda) · 팀 | 데이터 수집·정리, 최종 데이터 통합과 시각화. 원본 미공개이며 과거 수치의 독립 재계산은 미검증. |
 
@@ -39,9 +42,9 @@
 
 **2026.06.25–2026.07.17 | 필리핀**
 
-- AI/ML 접근법, 데이터 활용 가능성, UX 및 구현 기술 옵션을 조사·검토했습니다.
-- 팀장 피드백을 반영해 발표자료를 개선하고 회사 경영진과 팀장진 앞에서 영어로 발표했습니다.
-- 구체적인 업무 주제·고객·내부 데이터·자료 및 세부 결과는 비공개입니다.
+- GPT와 Codex를 활용하여 머신러닝 모델과 Flask 웹 데모 프로토타입을 개발하고, 실제 실행·직원 대상 시연을 수행했습니다.
+- Metama 팀 및 회사 경영진·팀장진 앞에서 영어 발표를 2회 진행하고, 피드백을 반영해 최종 발표를 개선했습니다.
+- 원본 소스코드는 현재 미확보이며, 고객·내부 데이터·자료 및 이후 상용 출시 여부는 공개 또는 확인하지 않습니다.
 
 ### 연구·경진대회
 
@@ -72,3 +75,7 @@
 - TOPCIT — 제23회 200점 · 제24회 190점 · 제25회 308점
 
 팀 프로젝트는 개인 기여와 팀 성과를 구분합니다. AI 도구가 지원한 구현·테스트·문서 작성 범위 및 실제 데이터 재현의 한계는 각 저장소에서 확인할 수 있습니다.
+
+## GitHub 활동과 연락
+
+[공개 저장소 및 활동](https://github.com/jun5007?tab=repositories) · [포트폴리오](https://jun5007.github.io/ko/) · [DACON 공식 활동](https://dacon.io/myprofile/538894/competition). 별도 이메일 주소는 공개하지 않습니다.
