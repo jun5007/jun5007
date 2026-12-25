@@ -6,7 +6,7 @@
 
 AI & Big Data undergraduate at Soonchunhyang University, interested in connecting data collection and analysis, model experimentation and validation, and runnable AI prototypes.
 
-[**Portfolio website**](https://jun5007.github.io/) · [한국어 포트폴리오](https://jun5007.github.io/ko/) · [Publication record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
+[**Portfolio website**](https://jun5007.github.io/) · [한국어 포트폴리오](https://jun5007.github.io/ko/) · [DACON official profile](https://dacon.io/myprofile/538894/competition) · [Publication record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 
 ## Featured Projects
 
@@ -47,14 +47,14 @@ AI & Big Data undergraduate at Soonchunhyang University, interested in connectin
 
 - **KSCI Summer Conference 2025 — Co-author:** Forecasting Monthly Industry Returns Using Exchange-Rate Sensitivity-Based Clustering and a Synchronization Index. Minsung Lee wrote and presented the paper. [Publication record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 - **DACON ETRI Human Understanding AI Challenge:** Individual participation, Public 1st / Final Private 118th. Reflected on the gap in terms of validation and model selection.
-- **AI Technology Challenge for Port Problem Solving:** Official rank 322/468; best recorded Public score 0.88095. Source code unavailable.
-- **Deepvoice Detection AI Challenge:** Official rank 372/480; best recorded Public total score 0.69123. Source code unavailable.
-- **Sungkyunkwan University Multimodal AI Bias Challenge:** Public 2nd (1), Final Private 33rd/263 (0.85952).
-- **Samsung Collegiate Programming Challenge: AI Challenge:** Round 1 Public 215th/640 (0.8686); did not advance to round 2. Hidden rank not public.
-- **BARAM 2026 Wind Power Forecasting:** Public 76th (0.65569), Final Private 43rd/985 (0.65307).
-- **Newspaper & Broadcasting Reader Data Analysis Idea Competition:** Final 13th/46 (1.7 points, seven votes).
+- **[AI Technology Challenge for Port Problem Solving](https://github.com/jun5007/dacon-2026-port-ai-matching)**: Official rank 322/468; best recorded Public score 0.88095. Source code unavailable.
+- **[Deepvoice Detection AI Challenge](https://github.com/jun5007/dacon-2026-deepvoice-detection)**: Official rank 372/480; best recorded Public total score 0.69123. Source code unavailable.
+- **[Sungkyunkwan University Multimodal AI Bias Challenge](https://github.com/jun5007/dacon-2026-multimodal-ai-bias)**: Public 2nd (1), Final Private 33rd/263 (0.85952).
+- **[Samsung Collegiate Programming Challenge: AI Challenge](https://github.com/jun5007/dacon-2026-samsung-scpc-ai)**: Round 1 Public 215th/640 (0.8686); did not advance to round 2. Hidden rank not public.
+- **[BARAM 2026 Wind Power Forecasting](https://github.com/jun5007/dacon-2026-baram-wind-forecast)**: Public 76th (0.65569), Final Private 43rd/985 (0.65307).
+- **[Newspaper & Broadcasting Reader Data Analysis Idea Competition](https://github.com/jun5007/dacon-2025-news-reader-analysis)**: Final 13th/46 (1.7 points, seven votes).
 
-The [official DACON profile (리하르)](https://dacon.io/myprofile/538894/competition) recorded 7 ranked competitions and an overall platform rank of 1,328/173,206 (approximately top 0.77%) on December 25, 2026. BARAM finished in approximately the top 4.4% and has an achievement certificate; ETRI has a participation certificate. SKKU, Samsung, BARAM and reader-analysis materials are organized in separate private repositories; port and deepvoice are documentation-only. Competition outcomes are distinct from code release and reproducibility status.
+The [official DACON profile (리하르)](https://dacon.io/myprofile/538894/competition) recorded 7 ranked competitions and an overall platform rank of 1,328/173,206 (approximately top 0.77%) on December 25, 2026. BARAM finished in approximately the top 4.4% and has an achievement certificate; ETRI has a participation certificate. SKKU, Samsung, BARAM and reader-analysis materials are organized in separate public repositories; port and deepvoice are public documentation-only archives. Competition outcomes are distinct from code release and reproducibility status.
 
 ## Technical Experience
 
