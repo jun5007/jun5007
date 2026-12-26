@@ -19,6 +19,7 @@
 | [DACON ETRI 휴먼이해 AI](https://github.com/jun5007/dacon-etri-human-understanding-2026) · 개인 | LightGBM, 검증, 앙상블 | Public 1위 (0.50143), Final Private 118위 (0.59183). 공개 코드는 포트폴리오 재구성본이며 점수 재현은 미검증. |
 | [반도체 YouTube 담론 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis) · 개인 | BERTopic, UMAP, HDBSCAN, 한국어 NLP | 최종 댓글 4,826개, 8개 설정 비교, 26개 토픽. 원문 데이터 미공개로 완전 재현은 제한적. |
 | [DACON BARAM 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · 개인 | LightGBM, 시계열 검증, 물리 기반 피처 | Final Private 43위/985(상위 4.4%), Public 76위(0.65569). 재구성 Notebook 공개; 대회 점수 재현 미검증. |
+| [지역별 천식 의약품 사용량 예측](https://github.com/jun5007/asthma-medication-forecast) · 개인 | Ridge, 시계열 검증, 예측구간, 공공데이터 | 17개 시도 × 96개월 데이터로 다음 달 사용량 예측. 2025년 평가 RMSE 0.2681로 직전 달 값 대비 23.4% 감소. 90% 예측구간의 실제 적중률은 75.0%. 전체 파이프라인 재실행은 미검증. |
 
 ### 코드·실험·결과 바로 보기
 
