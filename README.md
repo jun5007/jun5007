@@ -50,14 +50,14 @@
 
 - **KSCI 2025 하계학술대회 공동저자:** 환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측. 이민성이 원고 작성과 발표를 담당했습니다. [논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 - **DACON ETRI 휴먼이해 인공지능 챌린지:** 개인 참가. Public 1위 / Final Private 118위. 두 결과의 차이를 검증 설계와 모델 선택 관점에서 회고했습니다.
-- **[항만 문제해결을 위한 AI 기술 공모전](https://github.com/jun5007/dacon-2026-port-ai-matching)**: 공식 322위/468, Public 최고 0.88095. 소스코드 미확보.
+- **[항만 문제해결을 위한 AI 기술 공모전](https://github.com/jun5007/dacon-2026-port-ai-matching)**: 공식 322위/468, Public 최고 0.88095. 최종 제출 정책 코드 공개, 전체 학습 코드는 미포함.
 - **[딥보이스 범죄 대응 AI 탐지](https://github.com/jun5007/dacon-2026-deepvoice-detection)**: 공식 372위/480, Public 최고 총점 0.69123. 소스코드 미확보.
 - **[성균관대학교 멀티모달 AI Bias 챌린지](https://github.com/jun5007/dacon-2026-multimodal-ai-bias)**: Public 2위 (1), Final Private 33위/263 (0.85952).
 - **[Samsung Collegiate Programming Challenge: AI 챌린지](https://github.com/jun5007/dacon-2026-samsung-scpc-ai)**: 1차 Public 215위/640 (0.8686), 2차 미진출. Hidden 순위 비공개.
 - **[BARAM 2026 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast)**: Public 76위 (0.65569), Final Private 43위/985 (0.65307).
 - **[신문과 방송 독자 데이터 분석 아이디어 경진대회](https://github.com/jun5007/dacon-2025-news-reader-analysis)**: 최종 13위/46 (1.7점, 투표 7개).
 
-[DACON 공식 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) 기준, 2026년 12월 25일 전체 랭킹 1,328위/173,206명(상위 약 0.77%), 공식 성적 등록 7개 대회. BARAM 최종 상위 약 4.4% 및 업적 인증서, ETRI 참가 인증서를 확인했습니다. 성균관대·삼성·BARAM·독자 분석 소스는 개별 공개 저장소로 정리했고, 항만·딥보이스는 공개 문서 전용 저장소입니다. 성적과 코드 공개·재현 상태는 별개입니다.
+[DACON 공식 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) 기준, 2026년 12월 25일 전체 랭킹 1,328위/173,206명(상위 약 0.77%), 공식 성적 등록 7개 대회. BARAM 최종 상위 약 4.4% 및 업적 인증서, ETRI 참가 인증서를 확인했습니다. 성균관대·삼성·BARAM·독자 분석 소스는 개별 공개 저장소로 정리했고, 항만은 최종 제출 정책 코드를 공개했으며, 딥보이스는 공개 문서 전용 저장소입니다. 성적과 코드 공개·재현 상태는 별개입니다.
 
 ## 기술 및 활용 경험
 
