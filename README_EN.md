@@ -20,6 +20,7 @@ AI & Big Data undergraduate at Soonchunhyang University (expected to enter fourt
 | [Semiconductor YouTube Topic Analysis](https://github.com/jun5007/semiconductor-youtube-topic-analysis) · Individual | BERTopic, UMAP, HDBSCAN, Korean NLP | 4,826 analyzed comments, eight configurations compared, 26 topics. Full historical reproduction is limited by unavailable raw inputs. |
 | [DACON BARAM Wind Power Forecasting](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · Individual | LightGBM, forward validation, physics-based features | Final Private 43/985 (top 4.4%), Public 76th (0.65569). Refactored notebook is public; score reproduction unverified. |
 | [Regional Asthma Medication Usage Forecasting](https://github.com/jun5007/asthma-medication-forecast) · Individual | Ridge, time-ordered validation, prediction intervals, public data | Next-month usage forecasts from 17 regions × 96 months. 2025 test RMSE 0.2681, 23.4% lower than a last-month baseline. Actual coverage of the 90% interval was 75.0%. Full pipeline rerun is unverified. |
+| [Medical Insight AI](https://github.com/jun5007/medical-insight-ai) · Individual | LLM tool calling, numeric checks, pandas, Streamlit | LLM service demo for asking questions about asthma forecasting results. The LLM can call only five allowlisted analysis tools, and an answer is blocked when its submitted key figures differ from the tool results. The public version uses synthetic data; accuracy with a real LLM is unmeasured. |
 
 ### Explore code, experiments and results
 

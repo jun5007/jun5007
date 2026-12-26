@@ -20,6 +20,7 @@
 | [반도체 YouTube 담론 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis) · 개인 | BERTopic, UMAP, HDBSCAN, 한국어 NLP | 최종 댓글 4,826개, 8개 설정 비교, 26개 토픽. 원문 데이터 미공개로 완전 재현은 제한적. |
 | [DACON BARAM 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · 개인 | LightGBM, 시계열 검증, 물리 기반 피처 | Final Private 43위/985(상위 4.4%), Public 76위(0.65569). 재구성 Notebook 공개; 대회 점수 재현 미검증. |
 | [지역별 천식 의약품 사용량 예측](https://github.com/jun5007/asthma-medication-forecast) · 개인 | Ridge, 시계열 검증, 예측구간, 공공데이터 | 17개 시도 × 96개월 데이터로 다음 달 사용량 예측. 2025년 평가 RMSE 0.2681로 직전 달 값 대비 23.4% 감소. 90% 예측구간의 실제 적중률은 75.0%. 전체 파이프라인 재실행은 미검증. |
+| [Medical Insight AI](https://github.com/jun5007/medical-insight-ai) · 개인 | LLM 도구 호출, 수치 검증, pandas, Streamlit | 천식 예측 결과를 질문으로 조회하는 LLM 서비스 데모. LLM은 허용된 분석 도구 5개만 호출하고, 제출한 핵심 수치가 도구 결과와 다르면 답변을 차단. 공개본은 가상 데이터를 사용하며 실제 LLM 답변 정확도는 미측정. |
 
 ### 코드·실험·결과 바로 보기
 
