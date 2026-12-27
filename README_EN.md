@@ -33,6 +33,7 @@ AI & Big Data undergraduate at Soonchunhyang University (expected to enter fourt
 
 | Project | Scope |
 |---|---|
+| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · Team of 5 | Streamlit app that analyzes spending from bank transaction files and compares spending choices. I built the shared app base, integrated the five members' projects, fixed bugs, and handled testing. Automated tests pass on Python 3.11–3.15. Tested only with synthetic transactions; live OpenAI calls are unverified. |
 | [Generative AI Package Dependency Network](https://github.com/jun5007/genai-package-dependency-network) · Team | 50 packages, 250 version snapshots, 4,509 dependency edges. Public results notebook rerun documented; collection, analysis design, code integration and visualization. |
 | [AI Music Scout](https://github.com/jun5007/ai-music-scout) · Individual | Natural-language music metadata retrieval; 5,000-song semantic-search pilot and 60-song synthetic demo. Human-rated recommendation quality and full-scale performance are unverified. |
 | [Graduation Requirements Chatbot](https://github.com/jun5007/graduation-requirements-chatbot) · Individual | Rule-based tool that calculates remaining graduation requirements from course records and retrieves related documents. No LLM is used. It runs on fictional rules; accuracy on real university rules is unverified. |

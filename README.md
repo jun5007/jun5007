@@ -33,6 +33,7 @@
 
 | 프로젝트 | 내용 |
 |---|---|
+| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · 5인 팀 | 은행 거래 파일로 소비를 분석하고 지출 선택을 비교하는 Streamlit 앱. 앱의 공통 기반을 만들고 다섯 팀원의 프로젝트 통합, 오류 수정, 테스트를 담당. Python 3.11~3.15에서 자동 테스트 통과. 가상 거래로만 검증했으며 실제 OpenAI 호출은 미검증. |
 | [생성형 AI 패키지 의존성 분석](https://github.com/jun5007/genai-package-dependency-network) · 팀 | 50개 패키지, 250개 버전 스냅샷, 4,509개 관계. 공개 CSV 기반 결과 Notebook 재실행 기록; 수집·분석 설계·코드 통합·시각화 담당. |
 | [AI Music Scout](https://github.com/jun5007/ai-music-scout) · 개인 | 자연어 취향 기반 음악 메타데이터 검색. 5,000곡 의미 검색 파일럿, 60곡 합성 데모. 사람 대상 추천 품질과 전체 규모 성능은 미검증. |
 | [졸업요건 챗봇](https://github.com/jun5007/graduation-requirements-chatbot) · 개인 | 학번과 이수내역으로 남은 졸업요건을 계산하고 관련 문서를 찾는 규칙 기반 도구. LLM은 사용하지 않음. 가상 규정으로 실행되며 실제 학교 규정에서의 정확도는 미검증. |
