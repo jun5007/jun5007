@@ -55,7 +55,7 @@
 - **[DACON ETRI 휴먼이해 인공지능 챌린지](https://github.com/jun5007/dacon-etri-human-understanding-2026)**: 개인 참가. Public 1위 (0.50143), Final Private 118위 (0.59183). Public 1위 후보는 이전 제출의 Public 점수를 이용해 섞은 결과여서, 단일 모델의 성능으로 보지 않습니다. 공개 코드는 포트폴리오 재구성본이며 점수 재현은 미검증입니다.
 - **[항만 문제해결을 위한 AI 기술 공모전](https://github.com/jun5007/dacon-2026-port-ai-matching)**: 공식 322위/468, Public 최고 0.88095. 최종 제출 정책 코드 공개, 전체 학습 코드는 미포함.
 - **[딥보이스 범죄 대응 AI 탐지](https://github.com/jun5007/dacon-2026-deepvoice-detection)**: 공식 372위/480, Public 최고 총점 0.69123. 소스코드 미확보.
-- **[성균관대학교 멀티모달 AI Bias 챌린지](https://github.com/jun5007/dacon-2026-multimodal-ai-bias)**: 최종 33위/263 (0.85952). Public 2위 (1)는 시험 문항별로 답을 지정한 제출의 점수이므로 모델 성능이 아닙니다.
+- **[성균관대학교 멀티모달 AI Bias 챌린지](https://github.com/jun5007/dacon-2026-multimodal-ai-bias)**: 최종 33위/263 (0.85952). Public 2위 점수 1은 공개 BBQ 자료에서 비슷한 질문의 정답을 옮긴 제출에서 처음 나왔고, 이후 일부 답을 문항별로 고쳤으므로 모델 성능이 아닙니다.
 - **[Samsung Collegiate Programming Challenge: AI 챌린지](https://github.com/jun5007/dacon-2026-samsung-scpc-ai)**: 1차 Public 215위/640 (0.8686), 2차 미진출. Hidden 순위 비공개.
 - **[BARAM 2026 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast)**: Public 76위 (0.65569), Final Private 43위/985 (0.65307).
 - **[신문과 방송 독자 데이터 분석 아이디어 경진대회](https://github.com/jun5007/dacon-2025-news-reader-analysis)**: 최종 13위/46 (1.7점, 투표 7개).
