@@ -15,11 +15,10 @@
 | 프로젝트 | 기술·분야 | 주요 결과와 검증 범위 |
 |---|---|---|
 | [AI CASE FILE](https://github.com/jun5007/AI-CASE-FILE) · 개인 | Qwen3, QLoRA, LLM/VLM, Adaptive RAG, FastAPI | 관련 질문 16개에서 Recall@3 62.5% → 84.375% (Sparse → Adaptive). 독립 Windows CPU 기능 테스트 433개 통과, 1개 제외. CPU 데모는 규칙 기반이며 전체 GPU 재실행은 미검증. 내 역할: 시스템 설계, 실험 평가·개선 및 문서화. |
-| [산업별 월간 수익률 예측](https://github.com/jun5007/exchange-rate-synchronization) · 팀 | K-Means, Random Forest, Walk-Forward Validation | KSCI 2025 하계학술대회 논문 공동저자. 초기 시계열 예측 프로토타입 구현 및 최종 예측 파트 공동 구현. 공개 R 코드는 원 연구 전체를 재현하지 않음. |
-| [DACON BARAM 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · 개인 | LightGBM, 시계열 검증, 물리 기반 피처 | Final Private 43위/985(상위 4.4%), Public 76위(0.65569). 공개 Notebook은 제출 코드가 아닌 대회 후 재구성본이며 점수는 측정하지 않음. |
-| [지역별 천식 의약품 사용량 예측](https://github.com/jun5007/asthma-medication-forecast) → [Medical Insight AI](https://github.com/jun5007/medical-insight-ai) · 개인 | 시계열 예측, 공공데이터, LLM 도구 호출, Streamlit | **예측:** 17개 시도 × 96개월 데이터로 다음 달 사용량 예측. 2025년 평가 RMSE 0.2681로 직전 달 값 대비 23.4% 감소. 90% 예측구간의 실제 적중률은 75.0%이며 전체 파이프라인 재실행은 미검증. **서비스:** 예측 결과를 질문으로 조회하는 LLM 데모. LLM은 허용된 분석 도구 5개만 호출하고, 핵심 수치가 도구 결과와 다르면 답변을 차단. 공개본은 가상 데이터를 사용하며 실제 LLM 답변 정확도는 미측정. |
-| [반도체 YouTube 담론 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis) · 개인 | BERTopic, UMAP, HDBSCAN, 한국어 NLP | 최종 댓글 4,826개, 8개 설정 비교, 26개 토픽. 원문 데이터 미공개로 완전 재현은 제한적. |
-| [TOUCHLINE 26](https://github.com/jun5007/touchline-26-tactics) · 개인 | Next.js, React, TypeScript, Vitest | 2026 월드컵 A조 실제 6경기에서 교체와 전술을 직접 골라 실제 감독의 선택과 비교하는 웹 앱. 미션 13개, 단위 테스트 132개 통과. 적합도는 직접 정한 규칙값이며 승률이 아님. 비공식 프로젝트이고 공개 배포 주소는 없음. |
+| [산업별 월간 수익률 예측](https://github.com/jun5007/exchange-rate-synchronization) · 팀 | K-Means, Random Forest, Walk-Forward Validation | KSCI 2025 하계학술대회 논문 공동저자. 초기 시계열 예측 프로토타입 구현 및 최종 예측 파트 공동 구현. 공개 R 코드를 보관 자료로 실행한 결과, 동조 변수를 더해도 예측이 나아진다는 근거는 확인되지 않음. |
+| [DACON BARAM 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · 개인 | LightGBM, 시계열 검증, 물리 기반 피처 | Final Private 43위/985(상위 4.4%), Public 76위(0.65569). 대회 후 재구성한 Notebook의 2024년 검증 점수는 0.630으로 풍속만 쓴 기준선 0.518보다 높음. 물리 보정의 추가 효과는 확인되지 않음. |
+| [지역별 천식 의약품 사용량 예측](https://github.com/jun5007/asthma-medication-forecast) → [Medical Insight AI](https://github.com/jun5007/medical-insight-ai) · 개인 | 시계열 예측, 공공데이터, LLM 도구 호출, Streamlit | **예측:** 17개 시도 × 96개월 데이터로 다음 달 사용량 예측. 2025년 평가 RMSE 0.2681로 직전 달 값 대비 23.4% 감소. 계절 기준모형보다도 낮지만 그 차이는 불확실함. 90% 예측구간의 실제 적중률은 75.0%. **서비스:** 예측 결과를 질문으로 조회하는 LLM 데모. LLM은 허용된 분석 도구 5개만 호출하고, 핵심 수치가 도구 결과와 다르면 답변을 차단. 공개본은 가상 데이터를 사용하며 실제 LLM 답변 정확도는 미측정. |
+| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · 5인 팀 | Python, pandas, Streamlit, Playwright | 은행 거래 파일로 소비를 분석하고 지출 선택을 비교하는 앱. 내 역할: 앱의 공통 기반 구현, 다섯 팀원의 프로젝트 통합, 오류 수정, 테스트. 자동 테스트 189개와 실제 브라우저 테스트 4개 통과. 가상 거래로만 검증했으며 실제 OpenAI 호출은 미검증. |
 
 ### 코드·실험·결과 바로 보기
 
@@ -33,11 +32,12 @@
 
 | 프로젝트 | 내용 |
 |---|---|
-| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · 5인 팀 | 은행 거래 파일로 소비를 분석하고 지출 선택을 비교하는 Streamlit 앱. 앱의 공통 기반을 만들고 다섯 팀원의 프로젝트 통합, 오류 수정, 테스트를 담당. Python 3.11~3.15에서 자동 테스트 통과. 가상 거래로만 검증했으며 실제 OpenAI 호출은 미검증. |
-| [생성형 AI 패키지 의존성 분석](https://github.com/jun5007/genai-package-dependency-network) · 팀 | 50개 패키지, 250개 버전 스냅샷, 4,509개 관계. 공개 CSV 기반 결과 Notebook 재실행 기록; 수집·분석 설계·코드 통합·시각화 담당. |
+| [반도체 YouTube 담론 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis) · 개인 | BERTopic으로 한국어 댓글 4,826개를 분석. 8개 설정을 비교해 26개 토픽을 도출. 원문 데이터 미공개로 완전 재현은 제한적. |
+| [TOUCHLINE 26](https://github.com/jun5007/touchline-26-tactics) · 개인 | 2026 월드컵 A조 실제 6경기의 교체와 전술을 골라 실제 감독의 선택과 비교하는 Next.js 웹 앱. 미션 13개, 단위 테스트 132개 통과. 적합도는 직접 정한 규칙값이며 승률이 아님. 비공식 프로젝트이고 공개 배포 주소는 없음. |
+| [생성형 AI 패키지 의존성 분석](https://github.com/jun5007/genai-package-dependency-network) · 팀 | 50개 패키지, 250개 버전 스냅샷, 4,509개 관계. 공개된 관계 자료로 PageRank를 다시 계산해 5개 시점 모두 일치 확인; 수집·분석 설계·코드 통합·시각화 담당. |
 | [AI Music Scout](https://github.com/jun5007/ai-music-scout) · 개인 | 자연어 취향 기반 음악 메타데이터 검색. 5,000곡 의미 검색 파일럿, 60곡 합성 데모. 사람 대상 추천 품질과 전체 규모 성능은 미검증. |
-| [졸업요건 챗봇](https://github.com/jun5007/graduation-requirements-chatbot) · 개인 | 학번과 이수내역으로 남은 졸업요건을 계산하고 관련 문서를 찾는 규칙 기반 도구. LLM은 사용하지 않음. 가상 규정으로 실행되며 실제 학교 규정에서의 정확도는 미검증. |
-| [뉴스·검색량과 주식시장 반응 분석](https://github.com/jun5007/issue-stock-eda) · 팀 | 데이터 수집·정리, 최종 데이터 통합과 시각화. 원본 미공개이며 과거 수치의 독립 재계산은 미검증. |
+| [졸업요건 챗봇](https://github.com/jun5007/graduation-requirements-chatbot) · 개인 | 학번과 이수내역으로 남은 졸업요건을 계산하고 관련 문서를 찾는 규칙 기반 도구. LLM은 사용하지 않음. 새로 만든 질문 22개에서 맞는 문서를 1순위로 찾은 비율 77.3%(단순 검색 27.3%). 질문은 AI가 작성했고 실제 학교 규정에서의 정확도는 미검증. |
+| [뉴스·검색량과 주식시장 반응 분석](https://github.com/jun5007/issue-stock-eda) · 팀 | 데이터 수집·정리, 최종 데이터 통합과 시각화. 비공개 원자료로 과거 수치를 재현. 검색량과 거래량의 상관 0.70은 종목 차이와 당일 거래량을 고려하면 0.07로 줄어듦. |
 
 ## 경험과 연구 활동
 
@@ -52,10 +52,10 @@
 ### 연구·경진대회
 
 - **KSCI 2025 하계학술대회 공동저자:** 환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측. 이민성이 원고 작성과 발표를 담당했습니다. [논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
-- **[DACON ETRI 휴먼이해 인공지능 챌린지](https://github.com/jun5007/dacon-etri-human-understanding-2026)**: 개인 참가. Public 1위 (0.50143), Final Private 118위 (0.59183). 두 결과의 차이를 검증 설계와 모델 선택 관점에서 회고했습니다. 공개 코드는 포트폴리오 재구성본이며 점수 재현은 미검증입니다.
+- **[DACON ETRI 휴먼이해 인공지능 챌린지](https://github.com/jun5007/dacon-etri-human-understanding-2026)**: 개인 참가. Public 1위 (0.50143), Final Private 118위 (0.59183). Public 1위 후보는 이전 제출의 Public 점수를 이용해 섞은 결과여서, 단일 모델의 성능으로 보지 않습니다. 공개 코드는 포트폴리오 재구성본이며 점수 재현은 미검증입니다.
 - **[항만 문제해결을 위한 AI 기술 공모전](https://github.com/jun5007/dacon-2026-port-ai-matching)**: 공식 322위/468, Public 최고 0.88095. 최종 제출 정책 코드 공개, 전체 학습 코드는 미포함.
 - **[딥보이스 범죄 대응 AI 탐지](https://github.com/jun5007/dacon-2026-deepvoice-detection)**: 공식 372위/480, Public 최고 총점 0.69123. 소스코드 미확보.
-- **[성균관대학교 멀티모달 AI Bias 챌린지](https://github.com/jun5007/dacon-2026-multimodal-ai-bias)**: Public 2위 (1), Final Private 33위/263 (0.85952).
+- **[성균관대학교 멀티모달 AI Bias 챌린지](https://github.com/jun5007/dacon-2026-multimodal-ai-bias)**: 최종 33위/263 (0.85952). Public 2위 (1)는 시험 문항별로 답을 지정한 제출의 점수이므로 모델 성능이 아닙니다.
 - **[Samsung Collegiate Programming Challenge: AI 챌린지](https://github.com/jun5007/dacon-2026-samsung-scpc-ai)**: 1차 Public 215위/640 (0.8686), 2차 미진출. Hidden 순위 비공개.
 - **[BARAM 2026 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast)**: Public 76위 (0.65569), Final Private 43위/985 (0.65307).
 - **[신문과 방송 독자 데이터 분석 아이디어 경진대회](https://github.com/jun5007/dacon-2025-news-reader-analysis)**: 최종 13위/46 (1.7점, 투표 7개).
