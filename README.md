@@ -8,6 +8,8 @@
 
 [**포트폴리오 웹사이트**](https://jun5007.github.io/ko/) · [English portfolio](https://jun5007.github.io/) · [DACON 공식 프로필](https://dacon.io/myprofile/538894/competition) · [학술논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 
+**지원용 자료:** [CV PDF](https://jun5007.github.io/downloads/seokjun-lee-cv-ko.pdf) · [Portfolio PDF](https://jun5007.github.io/downloads/seokjun-lee-portfolio-ko.pdf) · [프로젝트 시연·결과](https://jun5007.github.io/ko/#evidence)
+
 **연구 관심 분야:** 머신러닝·딥러닝, LLM/RAG, 데이터 분석, 의료 AI, 시계열 예측 (탐색 중). 대학원·연구 인턴십과 AI 관련 실무를 함께 준비하고 있습니다.
 
 ## 대표 프로젝트
@@ -18,7 +20,7 @@
 | [산업별 월간 수익률 예측](https://github.com/jun5007/exchange-rate-synchronization) · 팀 | K-Means, Random Forest, Walk-Forward Validation | KSCI 2025 하계학술대회 논문 공동저자. 초기 시계열 예측 프로토타입 구현 및 최종 예측 파트 공동 구현. 공개 R 코드를 보관 자료로 실행한 결과, 동조 변수를 더해도 예측이 나아진다는 근거는 확인되지 않음. |
 | [DACON BARAM 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · 개인 | LightGBM, 시계열 검증, 물리 기반 피처 | Final Private 43위/985(상위 4.4%), Public 76위(0.65569). 대회 후 재구성한 Notebook의 2024년 검증 점수는 0.630으로 풍속만 쓴 기준선 0.518보다 높음. 물리 보정의 추가 효과는 확인되지 않음. |
 | [지역별 천식 의약품 사용량 예측](https://github.com/jun5007/asthma-medication-forecast) → [Medical Insight AI](https://github.com/jun5007/medical-insight-ai) · 개인 | 시계열 예측, 공공데이터, LLM 도구 호출, Streamlit | **예측:** 17개 시도 × 96개월 데이터로 다음 달 사용량 예측. 2025년 평가 RMSE 0.2681로 직전 달 값 대비 23.4% 감소. 계절 기준모형보다도 낮지만 그 차이는 불확실함. 90% 예측구간의 실제 적중률은 75.0%. **서비스:** 예측 결과를 질문으로 조회하는 LLM 데모. LLM은 허용된 분석 도구 5개만 호출하고, 핵심 수치가 도구 결과와 다르면 답변을 차단. 공개본은 가상 데이터를 사용하며 실제 LLM 답변 정확도는 미측정. |
-| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · 5인 팀 | Python, pandas, Streamlit, Playwright | 은행 거래 파일로 소비를 분석하고 지출 선택을 비교하는 앱. 내 역할: 앱의 공통 기반 구현, 5인 팀의 개별 기능 통합, 오류 수정, 테스트. 자동 테스트 189개와 실제 브라우저 테스트 4개 통과. 가상 거래로만 검증했으며 실제 OpenAI 호출은 미검증. |
+| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · 5인 팀 | Python, pandas, Streamlit, Playwright | 은행 거래 파일로 소비를 분석하고 지출 선택을 비교하는 앱. 내 역할: 앱의 공통 기반 구현, 5인 팀의 개별 기능 통합, 오류 수정, 테스트. Windows 기록 189개 통과·4개 제외; Linux CI 예시 187개 통과·6개 제외, 별도 Chromium 통합 검사 4개 통과. 가상 거래로만 검증했으며 실제 OpenAI 호출은 미검증. |
 
 ### 코드·실험·결과 바로 보기
 
@@ -82,3 +84,4 @@
 ## GitHub 활동과 연락
 
 [공개 저장소 및 활동](https://github.com/jun5007?tab=repositories) · [포트폴리오](https://jun5007.github.io/ko/) · [DACON 공식 활동](https://dacon.io/myprofile/538894/competition). 별도 이메일 주소는 공개하지 않습니다.
+

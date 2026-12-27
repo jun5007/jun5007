@@ -8,6 +8,8 @@ AI & Big Data undergraduate at Soonchunhyang University (expected to enter fourt
 
 [**Portfolio website**](https://jun5007.github.io/) · [한국어 포트폴리오](https://jun5007.github.io/ko/) · [DACON official profile](https://dacon.io/myprofile/538894/competition) · [Publication record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
 
+**Application materials:** [CV PDF](https://jun5007.github.io/downloads/seokjun-lee-cv-en.pdf) · [Portfolio PDF](https://jun5007.github.io/downloads/seokjun-lee-portfolio-en.pdf) · [Project demos & evidence](https://jun5007.github.io/#evidence)
+
 **Research interests:** machine learning, deep learning, LLM/RAG, data analysis, medical AI and time-series forecasting (exploratory interests). Preparing for graduate study, research internships and AI industry roles.
 
 ## Featured Projects
@@ -18,7 +20,7 @@ AI & Big Data undergraduate at Soonchunhyang University (expected to enter fourt
 | [Monthly Industry Return Forecasting](https://github.com/jun5007/exchange-rate-synchronization) · Team | K-Means, Random Forest, Walk-Forward Validation | KSCI Summer Conference 2025 co-author. Built initial time-ordered forecasting prototype and co-implemented the final prediction component. Running the public R code on the preserved data showed no evidence that the synchronization feature improves forecasts. |
 | [DACON BARAM Wind Power Forecasting](https://github.com/jun5007/dacon-2026-baram-wind-forecast) · Individual | LightGBM, forward validation, physics-based features | Final Private 43/985 (top 4.4%), Public 76th (0.65569). The post-competition notebook scores 0.630 on 2024 validation data, above 0.518 for a wind-speed-only baseline. No added benefit from the physics correction was established. |
 | [Regional Asthma Medication Usage Forecasting](https://github.com/jun5007/asthma-medication-forecast) → [Medical Insight AI](https://github.com/jun5007/medical-insight-ai) · Individual | Time-series forecasting, public data, LLM tool calling, Streamlit | **Forecast:** next-month usage from 17 regions × 96 months. 2025 test RMSE 0.2681, 23.4% lower than a last-month baseline. It is also lower than a seasonal baseline, but that difference is uncertain. Actual coverage of the 90% interval was 75.0%. **Service:** LLM demo for asking questions about the forecasts. The LLM can call only five allowlisted analysis tools, and an answer is blocked when its key figures differ from the tool results. The public version uses synthetic data; accuracy with a real LLM is unmeasured. |
-| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · Team of 5 | Python, pandas, Streamlit, Playwright | App that analyzes spending from bank transaction files and compares spending choices. My role: built the shared app base, integrated the five-person team's individual modules, fixed bugs and handled testing. 189 automated tests and four real-browser tests passed. Tested only with synthetic transactions; live OpenAI calls are unverified. |
+| [SpendWise AI](https://github.com/jun5007/spendwise-ai) · Team of 5 | Python, pandas, Streamlit, Playwright | App that analyzes spending from bank transaction files and compares spending choices. My role: built the shared app base, integrated the five-person team's individual modules, fixed bugs and handled testing. Windows record: 189 passed, 4 skipped; Linux CI example: 187 passed, 6 skipped; four separate Chromium integration checks passed. Tested only with synthetic transactions; live OpenAI calls are unverified. |
 
 ### Explore code, experiments and results
 
@@ -82,3 +84,4 @@ Team results are distinguished from personal contributions. Each repository docu
 ## GitHub activity & contact
 
 [Repositories and activity](https://github.com/jun5007?tab=repositories) · [Portfolio](https://jun5007.github.io/) · [Official DACON activity](https://dacon.io/myprofile/538894/competition). No personal email address is published.
+
