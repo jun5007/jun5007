@@ -37,7 +37,7 @@
 | [반도체 YouTube 담론 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis) · 개인 | BERTopic으로 한국어 댓글 4,826개를 분석. 8개 설정을 비교해 26개 토픽을 도출. 원문 데이터 미공개로 완전 재현은 제한적. |
 | [TOUCHLINE 26](https://github.com/jun5007/touchline-26-tactics) · 개인 | 2026 월드컵 A조 실제 6경기의 교체와 전술을 골라 실제 감독의 선택과 비교하는 Next.js 웹 앱. 미션 13개, 단위 테스트 132개 통과. 적합도는 직접 정한 규칙값이며 승률이 아님. 비공식 프로젝트이고 공개 배포 주소는 없음. |
 | [생성형 AI 패키지 의존성 분석](https://github.com/jun5007/genai-package-dependency-network) · 팀 | 50개 패키지, 250개 버전 스냅샷, 4,509개 관계. 공개된 관계 자료로 PageRank를 다시 계산해 5개 시점 모두 일치 확인; 수집·분석 설계·코드 통합·시각화 담당. |
-| [AI Music Scout](https://github.com/jun5007/ai-music-scout) · 개인 | 자연어 취향 기반 음악 메타데이터 검색. 5,000곡 의미 검색 파일럿, 60곡 합성 데모. 사람 대상 추천 품질과 전체 규모 성능은 미검증. |
+| [AI Music Scout](https://github.com/jun5007/ai-music-scout) · 개인 | 자연어 취향, Qwen3-4B, multilingual-E5 검색, Python 근거 검증, FastAPI를 결합한 개인 음악 정보 검색·추천 프로젝트. 과거 원본 실험에서 414,737곡 메타데이터 카탈로그 구축, 5,000곡 의미 검색 파일럿, GPU 3개 시나리오·18곡 추천 실행, 회귀 테스트 161개 통과 기록. 공개본은 합성 60곡 데모이며 실제 사용자 추천 품질·전체 규모 성능은 미검증. [실험 기록](https://github.com/jun5007/ai-music-scout/blob/main/docs/EXPERIMENT_RESULTS.md) |
 | [졸업요건 챗봇](https://github.com/jun5007/graduation-requirements-chatbot) · 개인 | 학번과 이수내역으로 남은 졸업요건을 계산하고 관련 문서를 찾는 규칙 기반 도구. LLM은 사용하지 않음. 새로 만든 질문 22개에서 맞는 문서를 1순위로 찾은 비율 77.3%(단순 검색 27.3%). 질문은 AI가 작성했고 실제 학교 규정에서의 정확도는 미검증. |
 | [약봉투 통합 안전 점검](https://github.com/jun5007/yakbongtu-check) · 개인 | 공공 DUR 데이터 기반 약 목록 정리·상담 준비용 개인 학습 프로젝트. 표준코드 스냅샷 46,850품목의 이름을 검색하며, 규칙 유무를 확인할 수 있는 비율은 일반 18.1%, 전문 57.8%. 합성 오류 900개에서 이름 검색 Top-3 98.4%; 실제 약봉투·사용자 및 임상 성능 미검증. 주제·사용성 검토·개선 방향은 본인, 구현·실험은 Claude 지원. |
 | [뉴스·검색량과 주식시장 반응 분석](https://github.com/jun5007/issue-stock-eda) · 팀 | 데이터 수집·정리, 최종 데이터 통합과 시각화. 비공개 원자료로 과거 수치를 재현. 뉴스·검색량을 합친 이슈강도와 다음 거래일 로그 거래량의 상관 0.70은 종목 차이와 당일 거래량을 고려하면 0.07로 줄어듦. |
@@ -55,7 +55,7 @@
 ### 연구·경진대회
 
 - **KSCI 2025 하계학술대회 공동저자:** 환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측. 이민성이 원고 작성과 발표를 담당했습니다. [논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
-- **[DACON ETRI 휴먼이해 인공지능 챌린지](https://github.com/jun5007/dacon-etri-human-understanding-2026)**: 개인 참가 및 검증 회고. Public 점수에 의존한 후보 선택과 정답 추정 실험이 기록되어 있어 순위를 모델 성능이나 대표 성과로 제시하지 않습니다. [실험 기록 및 한계](https://github.com/jun5007/dacon-etri-human-understanding-2026#limitations) · [대회 규정](https://dacon.io/competitions/official/236690/overview/rules).
+- **[DACON ETRI 휴먼이해 인공지능 챌린지](https://github.com/jun5007/dacon-etri-human-understanding-2026)**: 개인 참가 및 검증 회고. 12종 센서 로그로 특성을 만들고 7개 타깃별 LightGBM 모델을 실험했습니다. 기록된 과거 결과는 Public 1위(0.50143), Final Private 118위/409(0.59183), 제출 195회입니다(2026-12-25 공식 계정 확인 기록). Public 점수에 의존한 후보 선택과 정답 추정 시도가 기록되어 있으므로 순위는 모델 일반화 성능·수상·규정 적합성의 근거로 제시하지 않습니다. 공개 코드는 대회 후 재구성본이며 두 점수를 재현하지 않았습니다. [실험 기록 및 한계](https://github.com/jun5007/dacon-etri-human-understanding-2026#limitations) · [대회 규정](https://dacon.io/competitions/official/236690/overview/rules).
 - **[항만 문제해결을 위한 AI 기술 공모전](https://github.com/jun5007/dacon-2026-port-ai-matching)**: 공식 322위/468, Public 최고 0.88095. 최종 제출 정책 코드 공개, 전체 학습 코드는 미포함.
 - **[딥보이스 범죄 대응 AI 탐지](https://github.com/jun5007/dacon-2026-deepvoice-detection)**: 공식 372위/480, Public 최고 총점 0.69123. 소스코드 미확보.
 - **[성균관대학교 멀티모달 AI Bias 챌린지](https://github.com/jun5007/dacon-2026-multimodal-ai-bias)**: 참가 기록 및 데이터 누수 회고. 평가 문항과 겹치는 공개 자료의 정답 활용 및 문항별 수정이 기록되어 있어 순위를 성과로 제시하지 않습니다. [점수 출처와 한계](https://github.com/jun5007/dacon-2026-multimodal-ai-bias#public-10의-출처와-한계--where-the-public-10-came-from) · [대회 규정](https://dacon.io/competitions/official/236722/overview/rules).
